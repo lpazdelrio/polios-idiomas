@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Local environment & secrets (never commit tokens)
+.env
+.env.*
+*.local
+
+# Android build artifacts & local config
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/public/
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+*.log
